@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <header>
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><h1>Controle de Gastos</h1></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./relatorio.html">Relatorio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./perfil.html">Perfil</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    </header>
+    <div class="tudo">
+        <h2>Saldo</h2>
+       <div class="saldo">
+        <div class="positivo">
+            <h3>Entrada</h3>
+            <h1 id="sim">hjjg</h1>
+        </div>
+        <div class="negativo">
+            <h3>Saida</h3>
+            <h1 id="nao">kjk</h1>
+        </div>
+        <div class="resto">
+            <h3>Resto</h3>
+            <h1 id="resto">kjk</h1>
+        </div>
+       </div>
+       <h2>Informações</h2>
+       <div class="formulario">
+        <form action="">
+            <label for="descricao">Descrição</label>
+             <textarea class="form-control" id="descricao"></textarea>
+
+             <label for="descricao">Data</label>
+            <input type="date" id="data" class="form-control form-control-lg" type="text" placeholder=".form-control-lg" aria-label=".form-control-lg example">
+
+            <label for="valor">Valor</label>
+            <input type="number" id="valor" placeholder="1.000,00"  class="form-control form-control-lg" type="text" placeholder=".form-control-lg" aria-label=".form-control-lg example">
+
+            <div class="tipo">
+                <label for="tipo">Tipo de valor</label>
+                <select name="tipo" id="tipo" class="form-select" aria-label="Default select example">
+                    <option value="entrada">Entrada</option>
+                    <option value="saida">Saída</option>
+                </select>
+            </div>
+
+            <button type="button" class="btn btn-secondary" id="botao">Salvar</button>
+        </form>
+       </div>
+
+         <h2>Histórico</h2>
+       <div class="historico">
+        <table>
+            <thead>
+                <tr>
+                    <th>Descrição</th>
+                    <th>Data</th>
+                    <th>Valor</th>
+                    <th>Tipo</th>
+                </tr>
+            </thead>
+            <tbody id="corpo-tabela">
+                <tr>
+                    <td>Exemplo</td>
+                    <td>01/01/2024</td>
+                    <td>R$ 1000,00</td>
+                    <td>Entrada</td>
+                </tr>
+            </tbody>
+        </table>
+       </div>
+
+
+
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <script src="./index.js"></script>
+</body>
+</html>
